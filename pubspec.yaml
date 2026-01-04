@@ -1,0 +1,36 @@
+name: saveable
+description: Automatic variable-level state persistence.
+version: 0.1.0
+homepage: https://github.com/SPiercer/saveable
+repository: https://github.com/SPiercer/saveable
+issue_tracker: https://github.com/SPiercer/saveable/issues
+
+environment:
+  sdk: ^3.6.0
+  flutter: ">=3.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+topics:
+  - state-management
+  - persistence
+  - storage
+  - hydration
+
+platforms:
+  android:
+  ios:
+  linux:
+  macos:
+  web:
+  windows:
+
+funding:
+  - https://github.com/sponsors/SPiercer
